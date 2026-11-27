@@ -1,0 +1,240 @@
+
+/* ===== GLOBAL STYLES ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f0f7f3;
+  color: #183b2b;
+}
+
+/* ===== NAVIGATION BAR ===== */
+.navbar {
+  background: #145c3a;
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.navbar h1 {
+  margin: 0;
+  color: white;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.navbar span {
+  color: #e2f5e9;
+  font-size: 16px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+  max-width: 950px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin-bottom: 12px;
+  color: #145c3a;
+}
+
+.hero p {
+  color: #557264;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* ===== CARDS ===== */
+.upload-card,
+.how-it-works {
+  background: white;
+  padding: 35px;
+  border-radius: 18px;
+  margin-bottom: 28px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.055);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.upload-card:hover,
+.how-it-works:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.upload-card h2,
+.how-it-works h2 {
+  color: #145c3a;
+  margin-top: 0;
+  font-size: 25px;
+}
+
+.upload-card p {
+  line-height: 1.6;
+}
+
+/* ===== IMAGE UPLOAD ===== */
+input[type="file"] {
+  display: none;
+}
+
+.upload-button,
+.clear-button,
+.upload-card button {
+  display: inline-block;
+  padding: 13px 24px;
+  border: none;
+  border-radius: 9px;
+  background: #16834d;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 12px 5px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.upload-button:hover,
+.clear-button:hover,
+.upload-card button:hover {
+  background: #0e6037;
+  transform: translateY(-2px);
+}
+
+/* ===== IMAGE PREVIEW ===== */
+.preview {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f5faf6;
+  border: 1px dashed #a9cbb5;
+  border-radius: 14px;
+}
+
+.preview h3 {
+  color: #145c3a;
+}
+
+.preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  margin: 18px auto;
+  border-radius: 12px;
+}
+
+.placeholder {
+  color: #82968a;
+  margin-top: 25px;
+}
+
+/* ===== TEXT CLASSIFICATION ===== */
+.upload-card input[type="text"] {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  padding: 15px;
+  margin: 22px auto;
+  border: 1px solid #b8cbbf;
+  border-radius: 9px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.upload-card input[type="text"]:focus {
+  border-color: #16834d;
+  box-shadow: 0 0 0 3px rgba(22, 131, 77, 0.12);
+}
+
+/* ===== CLASSIFICATION RESULT ===== */
+.result {
+  background: #eaf6ee;
+  border-left: 5px solid #16834d;
+  padding: 24px;
+  border-radius: 12px;
+  margin-top: 28px;
+  text-align: left;
+}
+
+.result h3 {
+  color: #145c3a;
+  margin-top: 0;
+  font-size: 21px;
+}
+
+.result p {
+  line-height: 1.7;
+  margin: 10px 0;
+}
+
+/* ===== ERROR AND STATUS MESSAGES ===== */
+.error {
+  color: #c62828;
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+/* ===== HOW IT WORKS ===== */
+.how-it-works {
+  text-align: left;
+}
+
+.how-it-works p {
+  line-height: 1.8;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 16px 5%;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar h1 {
+    font-size: 25px;
+  }
+
+  .container {
+    margin: 28px auto;
+    padding: 0 14px;
+  }
+
+  .hero h2 {
+    font-size: 29px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .upload-card,
+  .how-it-works {
+    padding: 24px 17px;
+  }
+
+  .upload-card h2 {
+    font-size: 21px;
+  }
+
+  .upload-card button,
+  .upload-button {
+    margin: 9px 3px;
+  }
+}
